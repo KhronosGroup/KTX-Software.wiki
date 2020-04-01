@@ -9,7 +9,7 @@ KTX (Khronos Texture) is a lightweight file format for OpenGL^®^ and Vulkan^®^
 The original https://www.khronos.org/opengles/sdk/tools/KTX/file_format_spec/[file format specification] was created by Khronos's OpenGL ES and ARB-OpenGL ES Convergence Working Groups. The http://github.khronos.org/KTX-Specification/[Version 2.0 file format specification] was created by the 3D Formats Working Group which is also responsible for glTF™️.
 
 == Software
-The software in this repo includes `libktx`, a library for reading and writing KTX files, `.wasm` modules for libktx and a Basis transcoder together with Javascript wrappers and a set of tools. See the repo ../../README.md[README.md]
+The software in this repo includes `libktx`, a library for reading and writing KTX files, `.wasm` modules for libktx and a Basis transcoder together with Javascript wrappers and a set of tools. See the repo (../../README.md)[README.md]
 
 == libktx
 
