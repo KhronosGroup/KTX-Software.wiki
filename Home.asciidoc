@@ -2,14 +2,32 @@
 
 IMPORTANT: *Under construction. Please ignore. Seems no way to make private until its ready.*
 
-KTX (Khronos Texture) is a lightweight file format for OpenGL^®^ and Vulkan^®^ textures. KTX files contain all the parameters needed for texture loading. A single file can contain anything from a simple base-level 2D texture through to a cubemap array texture with mipmaps. Texture payloads can be in Basis Universal or https://github.com/BinomialLLC/basis_universal/wiki/UASTC-Texture-Specification[UASTC] formats, which can be transcoded to any GPU-supported format, in any of the block-compressed formats supported by OpenGL family and Vulkan APIs and extensions or in an uncompressed format. Basis Universal is a supercompressed block-compressed format. Other formats can be supercompressed with https://github.com/facebook/zstd[Zstandard].
+KTX (Khronos Texture) is a lightweight file format for OpenGL^®^ and Vulkan^®^ textures. KTX files contain all the parameters needed for texture loading. A single file can contain anything from a simple base-level 2D texture through to a cubemap array texture with mipmaps. Texture payloads can be in Basis Universal or https://github.com/BinomialLLC/basis_universal/wiki/UASTC-Texture-Specification[UASTC] formats, which can be transcoded to any GPU-supported format, in any of the block-compressed formats supported by OpenGL family and Vulkan APIs and extensions or in an uncompressed format. Basis Universal is a supercompressed block-compressed format. Other formats can be supercompressed with https://github.com/facebook/zstd[Zstandard] (zstd).
 
 == Format Specification
 
 The original https://www.khronos.org/opengles/sdk/tools/KTX/file_format_spec/[file format specification] was created by Khronos's OpenGL ES and ARB-OpenGL ES Convergence Working Groups. The http://github.khronos.org/KTX-Specification/[Version 2.0 file format specification] was created by the 3D Formats Working Group which is also responsible for glTF™️.
 
 == Software
-The software in this repo includes `libktx`, a library for reading and writing KTX files, `.wasm` modules for libktx and a Basis transcoder together with Javascript wrappers and a set of tools. See the repo (../../README.md)[README.md]
+
+The software in this repo includes `libktx`, a library for reading and writing KTX files, `.wasm` modules for libktx and a Basis transcoder together with Javascript wrappers and a set of command line tools. See the repo's https://github.com/KhronosGroup/KTX-Software[README.md] for details.
+
+At present there are no downloadable binaries. You will need to build the software for yourself.
+
+== Using KTX Files
+=== Creation
+`toktx`[https://github.khronos.org/KTX-Software/ktxtools/toktx.html], one of the tools in this repo, can be used to create KTX and KTX 2 files using .png or Netpbm files as input. When creating the latter it can encode to Basis Universal or UASTC and can supercompress with zstd. It can create any texture structure: 1D, 2D, 3D, 1D & 2D arrays, cube maps and cube map arrays.
+
+https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can also compress textures using Basis Universal format using a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
+
+Other software that can be used to create and edit KTX version 1 files and are expected to be updated for version 2 include:
+* The Adreno texture tool from Qualcomm, a GUI tool for compression and visualization of textures.
+* Mali Texture Compression Tool from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.
+* PVRTexTool from Imagination Technology, a graphical tool that can create and view files with either compressed or uncompressed textures.
+
+
+
+
 
 == libktx
 
