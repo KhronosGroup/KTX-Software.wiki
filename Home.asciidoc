@@ -27,7 +27,7 @@ Other software that can be used to create and edit KTX version 1 files and are e
 * PVRTexTool^3^ from Imagination Technology, a GUI tool that can create and view files with either compressed or uncompressed textures.
 * https://github.com/GPUOpen-Tools/compressonator#compressonator[Compressonator], from AMD's GPUOpen initiative, is a set of tools to allow artists and developers to more easily create compressed texture assets or model mesh optimizations and easily visualize the quality impact of various compression and rendering technologies. There is a https://github.com/KhronosGroup/glTF-Compressonator[glTF fork of Compressonator] which in theory should support KTX 2 sooner but it is not receiving much love at the moment.
 
-Another tool that can be used for creating KTX version 1 files with ETC 1 & 2 compressed payloads is https://github.com/Ericsson/ETCPACK[`etcpack`].
+***
 
 ^1^ Included in the Adreno SDK which can be downloaded from the https://developer.qualcomm.com/software/adreno-gpu-sdk/tools[Adreno GPU Tools and Resources] page.
 
@@ -37,7 +37,7 @@ Another tool that can be used for creating KTX version 1 files with ETC 1 & 2 co
 
 === Viewing
 
-In addition to the above mentioned GUI tools, http://pixelandpolygon.com/picopixel-download[PicoPixel]can be used for viewing KTX files & more and for debugging image handling in your applications.
+In addition to the above mentioned GUI tools, http://pixelandpolygon.com/picopixel-download[PicoPixel] can be used for viewing KTX files & more and for debugging image handling in your applications.
 
 == Using KTX 2 files in glTF
 
