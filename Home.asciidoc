@@ -16,107 +16,41 @@ At present there are no downloadable binaries. You will need to build the softwa
 
 == Using KTX Files
 === Creation
-`toktx`[https://github.khronos.org/KTX-Software/ktxtools/toktx.html], one of the tools in this repo, can be used to create KTX and KTX 2 files using .png or Netpbm files as input. When creating the latter it can encode to Basis Universal or UASTC and can supercompress with zstd. It can create any texture structure: 1D, 2D, 3D, 1D & 2D arrays, cube maps and cube map arrays.
+https://github.khronos.org/KTX-Software/ktxtools/toktx.html[`toktx`], one of the tools in this repo, can be used to create KTX and KTX 2 files using .png or Netpbm files as input. When creating the latter it can encode to Basis Universal or UASTC and can supercompress with zstd. It can create any texture structure: 1D, 2D, 3D, 1D & 2D arrays, cube maps and cube map arrays.
 
-https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can also compress textures using Basis Universal format using a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
+https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can be used to create textures encoded to Basis Universal format within a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
 
 Other software that can be used to create and edit KTX version 1 files and are expected to be updated for version 2 include:
 
-* The Adreno texture tool from Qualcomm, a GUI tool for compression and visualization of textures.
-* Mali Texture Compression Tool from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.
-* PVRTexTool from Imagination Technology, a GUI tool that can create and view files with either compressed or uncompressed textures.
+* The Adreno^1^ texture tool from Qualcomm, a GUI tool for compression and visualization of textures.
+* Mali Texture Compression Tool^2^ from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.
+* PVRTexTool^3^ from Imagination Technology, a GUI tool that can create and view files with either compressed or uncompressed textures.
+* https://github.com/GPUOpen-Tools/compressonator#compressonator[Compressonator], from AMD's GPUOpen initiative, is a set of tools to allow artists and developers to more easily create compressed texture assets or model mesh optimizations and easily visualize the quality impact of various compression and rendering technologies. There is a https://github.com/KhronosGroup/glTF-Compressonator[glTF fork of Compressonator] which in theory should support KTX 2 sooner but it is not receiving much love at the moment.
 
 Another tool that can be used for creating KTX version 1 files with ETC 1 & 2 compressed payloads is https://github.com/Ericsson/ETCPACK[`etcpack`].
+
+^1^ Included in the Adreno SDK which can be downloaded from the https://developer.qualcomm.com/software/adreno-gpu-sdk/tools[Adreno GPU Tools and Resources] page.
+
+^2^ One of the https://community.imgtec.com/developers/powervr/tools/[PowerVR Tools]. Download the https://community.imgtec.com/developers/powervr/installers/[PowerVR Tools Installer], run it and select the tools you wish to download and install.
+
+^3^ Download the http://malideveloper.arm.com/develop-for-mali/mali-gpu-texture-compression-tool/[Mali Texture Compression Tool] from the http://malideveloper.arm.com/[Mali Developer Center].
 
 === Viewing
 
 In addition to the above mentioned GUI tools, http://pixelandpolygon.com/picopixel-download[PicoPixel]can be used for viewing KTX files & more and for debugging image handling in your applications.
 
-== libktx
+== Using KTX 2 files in glTF
 
-libktx is an open source C library providing a set of functions for writing KTX files and for loading textures from them.
-Compatibility
+T.B.C.
 
-libktx is written using only Posix functions and is very portable. It includes both a GNU make file and a Visual Studio 2008 project file for building it.
-Features of v2.0
+== Using KTX files natively
 
-    Instantiate an OpenGL texture from a KTX file
-    Decompress an ETC1, ETC2 or EAC compressed texture image if the context does not support the format.
-    Convert textures with legacy LUMINANCE, LUMINANCE_ALPHA, etc. formats to the equivalent RED, RG, etc. format and appropriate swizzle, if loading in an OpenGL Core Profile context.
-    Construct a hash table of key-value pairs from the KTX file as the texture is loaded
-    Write a KTX file from an array of source images and an optional hash table of key-value pairs.
-    Construct and populate a hash table of key-value pairs.
+See the https://github.khronos.org/KTX-Software/libktx/index.html[libktx documentation] for complete details of the API and examples of its use. The examples under https://github.khronos.org/KTX-Software/libktx/index.html#overview[Usage Overview] on the introduction page provide a concise summary
 
-Usage examples
+== Reporting Problems
 
-    See the full documentation.
+To report problems or suggest new functionality, please use the https://github.com/KhronosGroup/KTX/issues[issues list] in the GitHub repository.
 
-The following example shows how to instantiate a texture using the library.
+== Discussion and Questions
 
-#define TEXTURE_FILE "../../../test images/up-reference.ktx"
-
-    GLuint texture = 0;
-    GLenum target;
-    GLenum glerror;
-    GLboolean isMipmapped;
-    KTX_error_code ktxerror;
-
-    ktxerror = ktxLoadTextureN(TEXTURE_FILE, &texture, &target, NULL, &isMipmapped, &glerror,
-    	                       0, NULL);
-
-    if (KTX_SUCCESS == ktxerror) {
-        glEnable(target);
-
-        if (isMipmapped) 
-            /* Enable bilinear mipmapping */
-            glTexParameteri(target, GL_TEXTURE_MIN_FILTER, GL_LINEAR_MIPMAP_NEAREST);
-        else
-            glTexParameteri(target, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
-        glTexParameteri(target, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
-        glTexEnvi(GL_TEXTURE_ENV, GL_TEXTURE_ENV_MODE, GL_MODULATE);
-    }
-
- 
-License
-
-Most of the code is licensed under a modified BSD license. The code for unpacking ETC1, ETC2 and EAC compressed textures has a separate license that restricts it to uses associated with Khronos Group APIs. See the full license text for more details.
-Working with KTX Files
-
-Currently four tools are known to be available for creating KTX files:
-
-    etcpack creates files with textures compressed by any of the ETC1, ETC2 or EAC formats.
-    toktx creates files with uncompressed textures in RED, RG, RGB or RGBA sized or unsized formats. Options are available to use ALPHA, LUMINANCE and LUMINANCE_ALPHA instead of RED and RG. This is a change in version 1.1. Previously ALPHA and LUMINANCE_ALPHA were the defaults for 1 and 2 channel images.
-    The Adreno texture tool from Qualcomm is a GUI tool for compression and visualization of textures.
-    Mali Texture Compression Tool from ARM is a GUI tool that can create and view files with either compressed or uncompressed textures.
-    PVRTexTool from Imagination Technology is graphical tool that can create and view files with either compressed or uncompressed textures.
-
-Both etcpack & toktx use Netpbm, (.ppm, .pgm and .pam) files as source images. You can use freely available tools such as ImageMagick or XnView to convert most image formats to Netpbm formats.
-
-etcpack is available from its GitHub repository.
-
-The Adreno texture tool is included in the Adreno SDK which can be downloaded from the Adreno GPU Tools and Resources page.
-
-PVRTexTool is one of the PowerVR Tools. Download the PowerVR Tools Installer, run it and select the tools you wish to download and install.
-
-You can download the Mali Texture Compression Tool from the Mali Developer Center.
-
-The source code for toktx is bundled with the libktx source, on which it is dependent, in the package available for download below. You can also download a Windows binary. Type toktx --help for usage.
-
-You can use Pico Pixel for viewing KTX files & more and for debugging image handling in your applications.
-Downloads
-
-The downloads below are very outdated. Clone the GitHub repository to get the latest source and to build binaries. Project files are available for all major platforms except Android.
-
-    Download the libktx and toktx source code. The bundle includes OpenGL ES 1.0 & 3.0 and OpenGL 3.3 applications showing how to use the library to load textures. It
-        zip format
-        compressed tar format
-    Download the Windows XP 32-bit binary of toktx.
-        toktx.exe
-
-Packages last updated 5/23/2013.
-Reporting Problems
-
-To report problems or suggest new functionality, please use the issues list in the GitHub repository.
-Discussion and Questions
-
-Use the KTX forum of the khronos.org forums for discussion and questions.
+Use the https://community.khronos.org/c/other-standards/ktx[KTX forum] of the https://community.khronos.org/[Khronos Group Community] Forums for discussion and questions.
