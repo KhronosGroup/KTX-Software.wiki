@@ -21,9 +21,10 @@ At present there are no downloadable binaries. You will need to build the softwa
 https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can also compress textures using Basis Universal format using a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
 
 Other software that can be used to create and edit KTX version 1 files and are expected to be updated for version 2 include:
- * The Adreno texture tool from Qualcomm, a GUI tool for compression and visualization of textures.
- * Mali Texture Compression Tool from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.
- * PVRTexTool from Imagination Technology, a graphical tool that can create and view files with either compressed or uncompressed textures.
+
+* The Adreno texture tool from Qualcomm, a GUI tool for compression and visualization of textures.
+* Mali Texture Compression Tool from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.
+* PVRTexTool from Imagination Technology, a graphical tool that can create and view files with either compressed or uncompressed textures.
 
 
 
