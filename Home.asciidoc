@@ -45,7 +45,7 @@ T.B.C.
 
 == Using KTX files natively
 
-See the https://github.khronos.org/KTX-Software/libktx/index.html[libktx documentation] for complete details of the API and examples of its use. The examples under https://github.khronos.org/KTX-Software/libktx/index.html#overview[Usage Overview] on the introduction page provide a concise summary
+See the https://github.khronos.org/KTX-Software/libktx/index.html[libktx documentation] for complete details of the API and examples of its use. The examples under https://github.khronos.org/KTX-Software/libktx/index.html#overview[Usage Overview] on the Introduction page provide a concise summary
 
 == Reporting Problems
 
