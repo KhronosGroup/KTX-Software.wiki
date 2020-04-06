@@ -12,7 +12,7 @@ The original https://www.khronos.org/opengles/sdk/tools/KTX/file_format_spec/[fi
 
 The software in this repo includes `libktx`, a library for reading and writing KTX files, a set of command line tools and `.wasm` modules for libktx and `msc_basis_transcoder`, a Basis image transcoder, together with Javascript wrappers for them. See the repo's https://github.com/KhronosGroup/KTX-Software[README.md] for details.
 
-At present there are no downloadable binaries. You will need to build the software for yourself.
+At present there are no downloadable binaries. You will need to build the software for yourself. Xcode projects, Visual Studio solutions and CMake files for linux and web builds are available (all generated from GYP masters). See the repo's https://github.com/KhronosGroup/KTX-Software/blob/master/BUILDING.md[BUILDING.md] for complete instructions.
 
 == Using KTX Files
 === Creation
@@ -38,6 +38,20 @@ Other software that can be used to create and edit KTX version 1 files and are e
 === Viewing
 
 In addition to the above mentioned GUI tools, http://pixelandpolygon.com/picopixel-download[PicoPixel] can be used for viewing KTX files & more and for debugging image handling in your applications.
+
+== Using KTX files on the Web
+
+=== libktx
+A JS binding for `libktx` is available for use with a `.wasm` compilation of the library. See https://github.khronos.org/KTX-Software/libktx_js.html[the documentation] for details of how to use it.
+
+=== Container-independent transcoder for JS parsers.
+There is also a JS binding for and a `.wasm` module of a container-independent transcoder for images encoded in Basis Universal format so those who wish to write their own parser in JS can do so. See https://github.khronos.org/KTX-Software/msc_basis_transcoder.html[the documentation] for details of how to use it.
+
+=== THREE.js loader
+There is a prototype loader in THREE.js. See ???.
+
+=== Babylon.js loader
+There is a prototype loader in Babylon.js. See ???.
 
 == Using KTX 2 files in glTF
 
