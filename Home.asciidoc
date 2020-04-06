@@ -42,10 +42,10 @@ In addition to the above mentioned GUI tools, http://pixelandpolygon.com/picopix
 == Using KTX files on the Web
 
 === libktx
-A JS binding for `libktx` is available for use with a `.wasm` compilation of the library. See https://github.khronos.org/KTX-Software/libktx_js.html[the documentation] for details of how to use it.
+A JS binding for `libktx` is available for use with a `.wasm` compilation of the library. See https://github.khronos.org/KTX-Software/libktx_js.html[its documentation] for details of how to use it.
 
 === Container-independent transcoder for JS parsers.
-There is also a JS binding for and a `.wasm` module of a container-independent transcoder for images encoded in Basis Universal format so those who wish to write their own parser in JS can do so. See https://github.khronos.org/KTX-Software/msc_basis_transcoder.html[the documentation] for details of how to use it.
+There is also a JS binding for and a `.wasm` module of a container-independent transcoder for images encoded in Basis Universal format so those who wish to write their own parser in JS can do so. See https://github.khronos.org/KTX-Software/msc_basis_transcoder.html[its documentation] for details of how to use it.
 
 === THREE.js loader
 There is a prototype loader in THREE.js. See ???.
