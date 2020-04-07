@@ -51,7 +51,7 @@ There is also a JS binding for and a `.wasm` module of a container-independent t
 There is a prototype loader in THREE.js. See ???.
 
 === Babylon.js loader
-There is a prototype loader in Babylon.js. See https://github.com/BabylonJS/Babylon.js/blob/master/src/Misc/khronosTextureContainer2.ts.
+There is a prototype loader in Babylon.js. See [khronosTextureContainer2.ts](https://github.com/BabylonJS/Babylon.js/blob/master/src/Misc/khronosTextureContainer2.ts).
 
 == Using KTX 2 files in glTF
 
