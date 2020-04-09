@@ -16,7 +16,7 @@ At present there are no downloadable binaries. You will need to build the softwa
 
 == Using KTX Files
 === Creation
-https://github.khronos.org/KTX-Software/ktxtools/toktx.html[`toktx`], one of the tools in this repo, can be used to create KTX and KTX 2 files using .png or Netpbm files as input. When creating the latter it can encode to Basis Universal or UASTC and can supercompress with zstd. It can create any texture structure: 1D, 2D, 3D, 1D & 2D arrays, cube maps and cube map arrays.
+https://github.khronos.org/KTX-Software/ktxtools/toktx.html[`toktx`], one of the tools in this repo, can be used to create KTX and KTX 2 files using .jpg, Netpbm or .png files as input. When creating the latter it can encode to Basis Universal or UASTC (under development) and can supercompress with zstd (under development). It can create any texture structure: 1D, 2D, 3D, 1D & 2D arrays, cube maps and cube map arrays.
 
 https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can be used to create textures encoded to Basis Universal format within a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
 
