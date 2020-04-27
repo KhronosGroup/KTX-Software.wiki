@@ -37,7 +37,11 @@ Other software that can be used to create and edit KTX version 1 files and are e
 
 === Viewing
 
-In addition to the above mentioned GUI tools, http://pixelandpolygon.com/picopixel-download[PicoPixel] can be used for viewing KTX files & more and for debugging image handling in your applications.
+There are also tools that focus on viewing. These include:
+
+* http://pixelandpolygon.com/picopixel-download[PicoPixel] which can be used for viewing KTX files & more and for debugging image handling in your applications. Windows only.
+
+* https://github.com/kopaka1822/ImageViewer[Image Viewer and Tonemapper] which can be used for viewing, image comparisons and statistics, tonemapping and mipmap generation. This has experimental KTX 2 support. Windows only.
 
 == Using KTX files on the Web
 
