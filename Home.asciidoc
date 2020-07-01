@@ -12,7 +12,9 @@ The original https://www.khronos.org/opengles/sdk/tools/KTX/file_format_spec/[fi
 
 The software in this repo includes `libktx`, a library for reading and writing KTX files, a set of command line tools and `.wasm` modules for `libktx` and `msc_basis_transcoder`, a Basis image transcoder, together with Javascript wrappers for them. See the repo's https://github.com/KhronosGroup/KTX-Software[README.md] for details.
 
-At present there are no downloadable binaries. You will need to build the software for yourself. Xcode projects, Visual Studio solutions and CMake files for linux and web builds are available (all generated from GYP masters). See the repo's https://github.com/KhronosGroup/KTX-Software/blob/master/BUILDING.md[BUILDING.md] for complete instructions.
+Downloadable binaries are available in the https://github.com/KhronosGroup/KTX-Software/releases[Releases section] of this repo. Binaries of the commmand line tools and `libktx` are available for GNU/Linux, macOS and windows. These packages include the resources necessary for developing applications that use `libktx`. Binaries of the .wasm modules and JS wrappers are also available.
+
+If you want to build the software yourself you will need to install CMake. See the repo's https://github.com/KhronosGroup/KTX-Software/blob/master/BUILDING.md[BUILDING.md] for complete instructions.
 
 == Using KTX Files
 === Creation
