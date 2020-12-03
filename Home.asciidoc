@@ -1,7 +1,5 @@
 = The KTX File Format and Tools
 
-IMPORTANT: *Under construction. Please ignore. Seems no way to make private until its ready.*
-
 KTX (Khronos Texture) is a lightweight file format for OpenGL^®^ and Vulkan^®^ textures. KTX files contain all the parameters needed for texture loading. A single file can contain anything from a simple base-level 2D texture through to a cubemap array texture with mipmaps. Texture payloads can be in Basis LZ/ETC1S or https://github.com/BinomialLLC/basis_universal/wiki/UASTC-Texture-Specification[Basis UASTC] formats, which can be transcoded to any GPU-supported format, in any of the block-compressed formats supported by OpenGL family and Vulkan APIs and extensions or in an uncompressed format. Basis LZ/ETC1S format is both block-compressed and supercompressed. Other formats can be supercompressed with https://github.com/facebook/zstd[Zstandard] (zstd).
 
 == Format Specification
