@@ -18,8 +18,6 @@ If you want to build the software yourself you will need to install CMake. See t
 === Creation
 https://github.khronos.org/KTX-Software/ktxtools/toktx.html[`toktx`], one of the tools in this repo, can be used to create KTX and KTX 2 files using .jpg, Netpbm or .png files as input. When creating the latter it can encode to Basis LZ/ETC1S or UASTC and can supercompress with zstd. It can create any texture structure: 1D, 2D, 3D, 1D & 2D arrays, cube maps and cube map arrays.
 
-https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can be used to create textures encoded to Basis ETC1S/LZ or UASTC formats within a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
-
 Other software that can be used to create and edit KTX version 1 files and are expected to be updated for version 2 include:
 
 * The Adreno^1^ texture tool from Qualcomm, a GUI tool for compression and visualization of textures.
@@ -52,14 +50,16 @@ A JS binding for `libktx` is available for use with a `.wasm` compilation of the
 There is also a JS binding for and a `.wasm` module of a container-independent transcoder for images encoded in Basis Universal format so those who wish to write their own parser in JS can do so. See https://github.khronos.org/KTX-Software/msc_basis_transcoder.html[its documentation] for details of how to use it.
 
 === THREE.js loader
-There is a prototype loader in THREE.js. See ???.
+The https://threejs.org/[three.js library] supports loading KTX2 textures, or glTF files containing KTX2 textures. See https://threejs.org/examples/?q=ktx#webgl_loader_texture_ktx2[loader / texture / ktx2].
 
 === Babylon.js loader
 There is a prototype loader in Babylon.js. See https://github.com/BabylonJS/Babylon.js/blob/master/src/Misc/khronosTextureContainer2.ts[khronosTextureContainer2.ts].
 
 == Using KTX 2 files in glTF
 
-T.B.C.
+https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can be used to update an existing glTF asset, creating textures encoded to Basis ETC1S/LZ or UASTC formats within a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
+
+https://gltf-transform.donmccurdy.com/cli.html[`gltf-transform`] can be used to update an existing glTF asset, creating textures encoded to Basis ETC1S/LZ or UASTC formats within a KTX2 container (`etc1s` or `uastc` commands). Compression is performed using the KTX-Software package and is only available via commandline.
 
 == Using KTX files natively
 
