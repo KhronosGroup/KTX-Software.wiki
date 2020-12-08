@@ -50,10 +50,10 @@ A JS binding for `libktx` is available for use with a `.wasm` compilation of the
 There is also a JS binding for and a `.wasm` module of a container-independent transcoder for images encoded in Basis Universal format so those who wish to write their own parser in JS can do so. See https://github.khronos.org/KTX-Software/msc_basis_transcoder.html[its documentation] for details of how to use it.
 
 === THREE.js loader
-The https://threejs.org/[three.js library] supports loading KTX2 textures, or glTF files containing KTX2 textures. See https://threejs.org/examples/?q=ktx#webgl_loader_texture_ktx2[loader / texture / ktx2].
+The https://threejs.org/[three.js library] supports loading KTX2 textures or glTF files pointing at or containing them. See https://threejs.org/examples/?q=ktx#webgl_loader_texture_ktx2[loader / texture / ktx2].
 
 === Babylon.js loader
-There is a prototype loader in Babylon.js. See https://github.com/BabylonJS/Babylon.js/blob/master/src/Misc/khronosTextureContainer2.ts[khronosTextureContainer2.ts].
+Babylon.js also supports loading KTX2 textures or glTF files pointing at or containing them. See https://doc.babylonjs.com/divingDeeper/materials/using/ktx2Compression[KTX2 Compressed Textures] in the Babylon.js docs. If you'd rather go straight to the loader code, see https://github.com/BabylonJS/Babylon.js/blob/master/src/Misc/khronosTextureContainer2.ts[khronosTextureContainer2.ts].
 
 == Using KTX 2 files in glTF
 
