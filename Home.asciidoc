@@ -41,6 +41,8 @@ There are also tools that focus on viewing. These include:
 
 * https://github.com/kopaka1822/ImageViewer[Image Viewer and Tonemapper] which can be used for viewing, image comparisons and statistics, tonemapping and mipmap generation. This has experimental KTX 2 support. Windows only.
 
+* https://github.com/alecazam/kram[Kram] can be used to encode, load, bundle, and view BC/ETC2/ASTC files as KTX/KTX2.  Scripted support for KTX2 and Basis files using libktx tools.  Windows/macOS with binary releases.
+
 == Using KTX files on the Web
 
 === libktx
