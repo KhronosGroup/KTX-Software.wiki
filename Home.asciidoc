@@ -24,6 +24,7 @@ Other software that can be used to create and edit KTX version 1 files and are e
 * Mali Texture Compression Tool^2^ from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.
 * PVRTexTool^3^ from Imagination Technology, a GUI tool that can create and view files with either compressed or uncompressed textures.
 * https://github.com/GPUOpen-Tools/compressonator#compressonator[Compressonator], from AMD's GPUOpen initiative, is a set of tools to allow artists and developers to more easily create compressed texture assets or model mesh optimizations and easily visualize the quality impact of various compression and rendering technologies. There is a https://github.com/KhronosGroup/glTF-Compressonator[glTF fork of Compressonator] which in theory should support KTX 2 sooner but it is not receiving much love at the moment.
+* https://developer.nvidia.com/nvidia-texture-tools-exporter[NVIDIA Texture Tools Exporter], available as a standalone GUI tool or a Photoshop Plugin. It supports loading from KTX1 and KTX2 textures and can export to KTX2.
 
 ***
 
