@@ -4,7 +4,7 @@ KTX (Khronos Texture) is a lightweight file format for OpenGL^®^ and Vulkan^®^
 
 == Format Specification
 
-The original https://www.khronos.org/opengles/sdk/tools/KTX/file_format_spec/[file format specification] was created by Khronos's OpenGL ES and ARB-OpenGL ES Convergence Working Groups. The http://github.khronos.org/KTX-Specification/[Version 2.0 file format specification] was created by the 3D Formats Working Group which is also responsible for glTF™️.
+The original https://www.khronos.org/registry/KTX/specs/1.0/ktxspec_v1.html[file format specification] was created by Khronos's OpenGL ES and ARB-OpenGL ES Convergence Working Groups. The http://github.khronos.org/KTX-Specification/[Version 2.0 file format specification] was created by the 3D Formats Working Group which is also responsible for glTF™️.
 
 == Software
 
