@@ -2,9 +2,13 @@
 
 KTX (Khronos Texture) is a lightweight file format for OpenGL^®^ and Vulkan^®^ textures. KTX files contain all the parameters needed for texture loading. A single file can contain anything from a simple base-level 2D texture through to a cubemap array texture with mipmaps. Texture payloads can be in Basis LZ/ETC1S or https://github.com/BinomialLLC/basis_universal/wiki/UASTC-Texture-Specification[Basis UASTC] formats, which can be transcoded to any GPU-supported format, in any of the block-compressed formats supported by OpenGL family and Vulkan APIs and extensions or in an uncompressed format. Basis LZ/ETC1S format is both block-compressed and supercompressed. Other formats can be supercompressed with https://github.com/facebook/zstd[Zstandard] (zstd).
 
+See the https://www.khronos.org/ktx/[Khronos KTX landing page] for more information about KTX and links to further information.
+
 == Format Specification
 
-The original https://www.khronos.org/registry/KTX/specs/1.0/ktxspec_v1.html[file format specification] was created by Khronos's OpenGL ES and ARB-OpenGL ES Convergence Working Groups. The http://github.khronos.org/KTX-Specification/[Version 2.0 file format specification] was created by the 3D Formats Working Group which is also responsible for glTF™️.
+The original https://www.khronos.org/registry/KTX/specs/1.0/ktxspec_v1.html[file format specification] was created by Khronos's OpenGL ES and ARB-OpenGL ES Convergence Working Groups. The https://www.khronos.org/registry/KTX/specs/2.0/ktxspec_v2.html[Version 2.0 file format specification] was created by the 3D Formats Working Group which is also responsible for glTF™️.
+
+See the https://www.khronos.org/registry/KTX/[Khronos KTX Registry] for more information about the specification.
 
 == Software
 
