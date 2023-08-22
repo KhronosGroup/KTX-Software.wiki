@@ -51,10 +51,10 @@ There are also tools that focus on viewing. These include:
 == Using KTX files on the Web
 
 === libktx
-A JS binding for `libktx` is available for use with a `.wasm` compilation of the library. See https://github.khronos.org/KTX-Software/libktx_js.html[its documentation] for details of how to use it.
+A JS binding for read-only `libktx` is available for use with a `.wasm` compilation of the library. See https://github.khronos.org/KTX-Software/ktxjswrappers/libktx_js.html[its documentation] for details of how to use it.
 
 === Container-independent transcoder for JS parsers.
-There is also a JS binding for and a `.wasm` module of a container-independent transcoder for images encoded in Basis Universal format so those who wish to write their own parser in JS can do so. See https://github.khronos.org/KTX-Software/msc_basis_transcoder.html[its documentation] for details of how to use it.
+There is also a JS binding for and a `.wasm` module of a container-independent transcoder for images encoded in Basis Universal format so those who wish to write their own parser in JS can do so. See https://github.khronos.org/KTX-Software/ktxjswrappers/msc_basis_transcoder.html[its documentation] for details of how to use it.
 
 === THREE.js loader
 The https://threejs.org/[three.js library] supports loading KTX2 textures or glTF files pointing at or containing them. See https://threejs.org/examples/?q=ktx#webgl_loader_texture_ktx2[loader / texture / ktx2].
@@ -67,6 +67,8 @@ Babylon.js also supports loading KTX2 textures or glTF files pointing at or cont
 https://github.com/zeux/meshoptimizer/tree/master/gltf[`gltfpack`] can be used to update an existing glTF asset, creating textures encoded to Basis ETC1S/LZ or UASTC formats within a KTX2 container (-tc flag). Compression is performed using the `basisu` executable and is thus only available in native builds.
 
 https://gltf-transform.donmccurdy.com/cli.html[`gltf-transform`] can be used to update an existing glTF asset, creating textures encoded to Basis ETC1S/LZ or UASTC formats within a KTX2 container (`etc1s` or `uastc` commands). Compression is performed using the KTX-Software package and is only available via commandline.
+
+The https://github.khronos.org/glTF-Compressor-Release/[glTF-Compressor Tool] is a web based tool that lets you interactively tune texture compression size and quality, with support for KTX 2.0 texture generation to optimize performance and memory. Support for geometry compression is expected to be added in future.
 
 == Using KTX files natively
 
