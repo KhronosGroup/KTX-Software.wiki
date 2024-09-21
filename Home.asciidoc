@@ -25,7 +25,7 @@ https://github.khronos.org/KTX-Software/ktxtools/toktx.html[`toktx`], one of the
 Other software that can be used to create and edit KTX version 1 files and are expected to be updated for version 2 include:
 
 * The Adreno^1^ texture tool from Qualcomm, a GUI tool for compression and visualization of textures.
-* Mali Texture Compression Tool^2^ from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.
+* +++<del>+++Mali Texture Compression Tool^2^ from ARM, a GUI tool that can create and view files with either compressed or uncompressed textures.+++</del>+++ Deprecated since 2022.
 * PVRTexTool^3^ from Imagination Technology, a GUI tool that can create and view files with either compressed or uncompressed textures.
 * https://github.com/GPUOpen-Tools/compressonator#compressonator[Compressonator], from AMD's GPUOpen initiative, is a set of tools to allow artists and developers to more easily create compressed texture assets or model mesh optimizations and easily visualize the quality impact of various compression and rendering technologies. There is a https://github.com/KhronosGroup/glTF-Compressonator[glTF fork of Compressonator] which in theory should support KTX 2 sooner but it is not receiving much love at the moment.
 * https://developer.nvidia.com/nvidia-texture-tools-exporter[NVIDIA Texture Tools Exporter], available as a standalone GUI tool or a Photoshop Plugin. It supports loading from KTX1 and KTX2 textures and can export to KTX2.
@@ -36,7 +36,7 @@ Other software that can be used to create and edit KTX version 1 files and are e
 
 ^2^ One of the https://community.imgtec.com/developers/powervr/tools/[PowerVR Tools]. Download the https://community.imgtec.com/developers/powervr/installers/[PowerVR Tools Installer], run it and select the tools you wish to download and install.
 
-^3^ Download the http://malideveloper.arm.com/develop-for-mali/mali-gpu-texture-compression-tool/[Mali Texture Compression Tool] from the http://malideveloper.arm.com/[Mali Developer Center].
+^3^ +++<del>+++Download the http://malideveloper.arm.com/develop-for-mali/mali-gpu-texture-compression-tool/[Mali Texture Compression Tool] from the http://malideveloper.arm.com/[Mali Developer Center].+++</del>+++
 
 === Viewing
 
